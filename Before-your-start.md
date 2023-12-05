@@ -24,4 +24,6 @@ distortion_coefficients: !!opencv-matrix
 
 * **B** - Printed tags: follow the `README.md` [link](https://zenodo.org/record/7738721/files/stag_stickers_ready.zip?download=1) for downloading it. Print them as paper stickers if you can.
 
+![](https://github.com/ibois-epfl/TSlam/raw/main/assets/img/stripetag.png)
+
 Now we can start!
