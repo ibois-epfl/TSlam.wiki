@@ -21,10 +21,10 @@ Once you have done stop the recording. An optimization will start. You can inspe
 ![](https://github.com/ibois-epfl/TSlam/blob/main/assets/img/mapensemble.png)
 
 
-# Geometry reconstruction
+## Geometry reconstruction
 For reconstructing the geometry you can run the following executable:
 
 ```bash
 ./build/utils/tslam_reconstruct <path-to-output-yml-file> <output-path> <mesh-name>
 ```
-This will reconstruct the geometry from the map. You can import this mesh in rhino, add new elements and export it in the same imported coordinate system. Added widgets will be visible in the next phase.
+This will reconstruct the geometry from the map. You can import this mesh in rhino, add new elements and export it in the same imported coordinate system as a mesh. You can do this in any modeller (Rhino, Blender, etc). Any added widgets will be visible in the next phase.
