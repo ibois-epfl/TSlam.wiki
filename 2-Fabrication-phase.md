@@ -1,1 +1,1 @@
-test
+Now that you have a map and a model with extra widgets for the fabrication (e.g. where to cut or drill). You can 
