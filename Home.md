@@ -1,7 +1,10 @@
 Welcome to the TSlam wiki!
 This is a hands-on guide to start using TSlam.
 
-## Before you start you will require:
+![](https://github.com/ibois-epfl/TSlam/blob/main/assets/img/overviewstart.jpg)
+
+## Before you start
+You will require a laptop running `Ubuntu 22` and,
 
 ### (a) A usb camera + calibration file
 
